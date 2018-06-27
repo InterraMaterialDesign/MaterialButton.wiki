@@ -1,6 +1,4 @@
-
-
-##OVERVIEW  
+## OVERVİEW
  
  The aim of this project is analyzing material design button’s styles and attributes. 
   
